@@ -1,0 +1,19 @@
+# Dependencies & build
+node_modules/
+dist/
+.vercel/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Raw source media preserved locally (optimized copies live in public/)
+hero web.mp4
+hero mobile.mp4
+logo.jpg
+imagens/

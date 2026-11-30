@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  /* Paleta Fruit Power Açaí */
+  --purple-primary: #391578;
+  --purple-rich: #290E57;
+  --purple-deep: #190B29;
+  --purple-void: #12061E;
+  --green-power: #76C900;
+  --green-bright: #96E43D;
+  --cream: #F8F5ED;
+  --cream-warm: #EFE9DC;
+  --white: #FFFFFF;
+  --graphite: #18131E;
+  --graphite-muted: #524860;
+
+  /* Tipografia */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Motion tokens — Emil Kowalski philosophy */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--purple-deep);
+    color: var(--graphite);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--purple-deep);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: var(--green-power);
+    color: var(--purple-deep);
+  }
+}
+
+/* Microinterações precisas (Emil Kowalski: nunca transition: all, :active scale(0.97), hover gated) */
+.fp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    transform 160ms var(--ease-out),
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+}
+
+.fp-btn:active {
+  transform: scale(0.97);
+}
+
+.fp-btn:focus-visible {
+  outline: 2px solid var(--green-bright);
+  outline-offset: 3px;
+}
+
+.fp-btn-primary {
+  background-color: var(--green-power);
+  color: var(--purple-deep);
+}
+
+.fp-btn-outline-light {
+  background-color: transparent;
+  color: var(--white);
+  border: 1.5px solid rgba(255, 255, 255, 0.42);
+}
+
+.fp-btn-purple {
+  background-color: var(--purple-primary);
+  color: var(--white);
+}
+
+.fp-btn-outline-dark {
+  background-color: transparent;
+  color: var(--purple-primary);
+  border: 1.5px solid rgba(57, 21, 120, 0.32);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .fp-btn-primary:hover {
+    background-color: var(--green-bright);
+  }
+
+  .fp-btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.8);
+  }
+
+  .fp-btn-purple:hover {
+    background-color: var(--purple-rich);
+  }
+
+  .fp-btn-outline-dark:hover {
+    background-color: rgba(57, 21, 120, 0.08);
+    border-color: var(--purple-primary);
+  }
+
+  .fp-media-zoom img {
+    transition: transform 600ms var(--ease-out);
+  }
+
+  .fp-media-zoom:hover img {
+    transform: scale(1.035);
+  }
+}
+
+/* Legibilidade tipográfica sobre o vídeo cinematográfico sem caixas genéricas */
+.hero-text-shadow {
+  text-shadow:
+    0 2px 24px rgba(14, 4, 24, 0.72),
+    0 1px 6px rgba(14, 4, 24, 0.55);
+}
+
+/* Reduced motion: suavizar sem remover compreensão */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .fp-btn,
+  .fp-media-zoom img {
+    transition-duration: 0.01ms !important;
+  }
+}
