@@ -28,14 +28,14 @@ export function Header({ isSolid }: HeaderProps) {
           : 'border-b border-transparent bg-transparent'
       }`}
     >
-      <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between px-5 md:px-10">
+      <div className="mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 md:h-[74px] md:px-10">
         {/* Logo Fruit Power oficial */}
         <a
           href="#inicio"
-          className="group flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#96E43D]"
+          className="group flex min-w-0 items-center gap-2.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#96E43D] sm:gap-3"
           aria-label="Fruit Power Açaí — Ir para o início"
         >
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-[#391578] ring-1 ring-white/20">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-[#391578] ring-1 ring-white/20 md:h-11 md:w-11">
             <img
               src={BRAND_CONFIG.media.logo}
               alt="Logo Fruit Power Açaí"
@@ -44,7 +44,7 @@ export function Header({ isSolid }: HeaderProps) {
               className="h-full w-full object-cover"
             />
           </span>
-          <span className="font-display whitespace-nowrap text-base font-bold tracking-tight text-white sm:text-lg">
+          <span className="font-display truncate whitespace-nowrap text-base font-bold tracking-tight text-white sm:text-lg">
             Fruit Power
             <span className="ml-1.5 text-[11px] font-semibold tracking-wider text-[#96E43D] uppercase sm:text-xs">
               Açaí
@@ -66,12 +66,12 @@ export function Header({ isSolid }: HeaderProps) {
         </nav>
 
         {/* CTA Desktop + Botão Mobile */}
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-3">
           <a
             href={BRAND_CONFIG.links.whatsappOrder}
             target="_blank"
             rel="noopener noreferrer"
-            className="fp-btn fp-btn-primary hidden px-5 py-2.5 text-sm sm:inline-flex"
+            className="fp-btn fp-btn-primary hidden px-5 py-2.5 text-sm md:inline-flex"
           >
             Peça agora
           </a>
@@ -82,7 +82,7 @@ export function Header({ isSolid }: HeaderProps) {
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 bg-[#190B29]/50 text-white transition-transform duration-150 active:scale-95 lg:hidden"
+            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-white/15 bg-[#190B29]/60 text-white transition-transform duration-150 active:scale-95 lg:hidden"
           >
             {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>

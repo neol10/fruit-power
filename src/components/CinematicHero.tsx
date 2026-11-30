@@ -234,7 +234,7 @@ export function CinematicHero({ onPastHeroChange }: CinematicHeroProps) {
       );
       masterTl.to(
         moment3Ref.current,
-        { opacity: 0, y: -16, duration: 0.06, ease: 'power2.inOut' },
+        { opacity: 0, y: -6, duration: 0.06, ease: 'power2.inOut' },
         0.67,
       );
 
@@ -380,12 +380,12 @@ export function CinematicHero({ onPastHeroChange }: CinematicHeroProps) {
         {/* MOMENTO 01 — A ORIGEM */}
         <div
           ref={moment1Ref}
-          className="absolute right-6 bottom-[15svh] left-6 max-w-xl md:top-1/2 md:right-auto md:bottom-auto md:left-[6vw] md:max-w-[38vw] md:-translate-y-1/2"
+          className="absolute right-5 bottom-[16svh] left-5 max-w-xl sm:right-6 sm:left-6 md:top-1/2 md:right-auto md:bottom-auto md:left-[6vw] md:max-w-[38vw] md:-translate-y-1/2"
         >
-          <p className="hero-text-shadow mb-3 text-xs font-semibold tracking-[0.22em] text-[#96E43D] uppercase md:text-sm">
+          <p className="hero-text-shadow mb-2.5 text-[11px] font-semibold tracking-[0.22em] text-[#96E43D] uppercase sm:mb-3 sm:text-xs md:text-sm">
             Fruit Power Açaí
           </p>
-          <h1 className="hero-text-shadow text-[clamp(2.45rem,6.2vw,5.15rem)] leading-[0.98] font-extrabold text-white">
+          <h1 className="hero-text-shadow text-[clamp(2.15rem,9vw,3rem)] leading-[0.98] font-extrabold text-white md:text-[clamp(2.8rem,6.2vw,5.15rem)]">
             Tudo começa
             <br />
             com o <span className="text-[#96E43D]">sabor.</span>
@@ -395,9 +395,9 @@ export function CinematicHero({ onPastHeroChange }: CinematicHeroProps) {
         {/* Indicador de scroll discreto e visível */}
         <div
           ref={indicatorRef}
-          className="absolute inset-x-0 bottom-[4.5svh] flex flex-col items-center gap-2 text-[#F8F5ED]/90"
+          className="absolute inset-x-0 bottom-[3.5svh] flex flex-col items-center gap-1.5 text-[#F8F5ED]/90 sm:bottom-[4.5svh] sm:gap-2"
         >
-          <span className="hero-text-shadow text-[11px] font-semibold tracking-[0.24em] uppercase">
+          <span className="hero-text-shadow text-[10px] font-semibold tracking-[0.24em] uppercase sm:text-[11px]">
             Role para explorar
           </span>
           <span className="flex h-7 w-7 items-center justify-center rounded-full border border-white/25 bg-[#190B29]/35">
@@ -408,41 +408,41 @@ export function CinematicHero({ onPastHeroChange }: CinematicHeroProps) {
         {/* MOMENTO 02 — A DESCIDA */}
         <div
           ref={moment2Ref}
-          className="absolute right-6 bottom-[16svh] left-6 max-w-lg md:top-[38%] md:right-auto md:bottom-auto md:left-[6vw] md:max-w-[35vw]"
+          className="absolute right-5 bottom-[15svh] left-5 max-w-lg sm:right-6 sm:left-6 md:top-[38%] md:right-auto md:bottom-auto md:left-[6vw] md:max-w-[35vw]"
         >
-          <h2 className="hero-text-shadow text-[clamp(2.35rem,5.6vw,4.75rem)] leading-[0.98] font-extrabold text-white">
+          <h2 className="hero-text-shadow text-[clamp(2.1rem,8.5vw,2.9rem)] leading-[0.98] font-extrabold text-white md:text-[clamp(2.6rem,5.6vw,4.75rem)]">
             Cremosidade
             <br />
             que <span className="text-[#96E43D]">conquista.</span>
           </h2>
         </div>
 
-        {/* MOMENTO 03 — O ENCONTRO (mobile no terço superior para não cobrir o pote) */}
+        {/* MOMENTO 03 — O ENCONTRO (sempre abaixo do header fixo de 68px no mobile) */}
         <div
           ref={moment3Ref}
-          className="absolute top-[13svh] right-6 left-6 max-w-lg md:top-1/2 md:right-auto md:left-[6vw] md:max-w-[36vw] md:-translate-y-1/2"
+          className="absolute top-[max(92px,13svh)] right-5 left-5 max-w-lg sm:right-6 sm:left-6 md:top-1/2 md:right-auto md:left-[6vw] md:max-w-[36vw] md:-translate-y-1/2"
         >
-          <h2 className="hero-text-shadow text-[clamp(2.25rem,5.4vw,4.6rem)] leading-[0.98] font-extrabold text-white">
+          <h2 className="hero-text-shadow text-[clamp(1.95rem,7.8vw,2.75rem)] leading-[0.98] font-extrabold text-white md:text-[clamp(2.6rem,5.4vw,4.6rem)]">
             Da nossa fábrica
             <br />
             para <span className="text-[#96E43D]">você.</span>
           </h2>
-          <p className="hero-text-shadow mt-3.5 text-base font-medium text-[#F8F5ED]/92 md:text-xl">
+          <p className="hero-text-shadow mt-2.5 text-sm font-medium text-[#F8F5ED]/92 sm:mt-3 sm:text-base md:text-xl">
             Produção própria. Sabor de verdade.
           </p>
         </div>
 
-        {/* MOMENTO 04 — GRANDE FINAL: Título (mobile no terço superior, desktop à esquerda) */}
+        {/* MOMENTO 04 — GRANDE FINAL: Título (sempre abaixo do header fixo no mobile) */}
         <div
           ref={moment4TitleRef}
-          className="absolute top-[12.5svh] right-6 left-6 max-w-lg md:top-[44%] md:right-auto md:left-[6vw] md:max-w-[36vw] md:-translate-y-1/2"
+          className="absolute top-[max(92px,12.5svh)] right-5 left-5 max-w-lg sm:right-6 sm:left-6 md:top-[44%] md:right-auto md:left-[6vw] md:max-w-[36vw] md:-translate-y-1/2"
         >
-          <h2 className="hero-text-shadow text-[clamp(2.45rem,5.8vw,5rem)] leading-[0.96] font-extrabold text-white">
+          <h2 className="hero-text-shadow text-[clamp(2.1rem,8.4vw,2.95rem)] leading-[0.96] font-extrabold text-white md:text-[clamp(2.8rem,5.8vw,5rem)]">
             Desperte
             <br />
             <span className="text-[#96E43D]">seu poder.</span>
           </h2>
-          <p className="hero-text-shadow mt-3 text-base font-medium text-[#F8F5ED]/92 md:text-lg">
+          <p className="hero-text-shadow mt-2 text-sm font-medium text-[#F8F5ED]/92 sm:mt-3 sm:text-base md:text-lg">
             Pioneiros no açaí em Limeira.
           </p>
         </div>
@@ -450,20 +450,20 @@ export function CinematicHero({ onPastHeroChange }: CinematicHeroProps) {
         {/* MOMENTO 04 — CTAs (mobile ancorado na base sem cobrir o pote; desktop logo abaixo do título) */}
         <div
           ref={moment4CtaRef}
-          className="absolute right-6 bottom-[5svh] left-6 flex flex-wrap items-center gap-3 md:top-[calc(44%+7.5rem)] md:right-auto md:bottom-auto md:left-[6vw] md:max-w-[36vw]"
+          className="absolute right-5 bottom-[4svh] left-5 flex flex-wrap items-center gap-2.5 sm:right-6 sm:bottom-[5svh] sm:left-6 sm:gap-3 md:top-[calc(44%+7.5rem)] md:right-auto md:bottom-auto md:left-[6vw] md:max-w-[36vw]"
         >
           <a
             href={BRAND_CONFIG.links.whatsappOrder}
             target="_blank"
             rel="noopener noreferrer"
-            className="fp-btn fp-btn-primary px-6 py-3.5 text-sm shadow-lg shadow-[#12061E]/40 md:px-7 md:text-base"
+            className="fp-btn fp-btn-primary px-5 py-3 text-[13px] shadow-lg shadow-[#12061E]/40 sm:px-6 sm:py-3.5 sm:text-sm md:px-7 md:text-base"
           >
             Peça seu açaí
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
           <a
             href="#fabrica"
-            className="fp-btn fp-btn-outline-light bg-[#190B29]/45 px-6 py-3.5 text-sm md:px-7 md:text-base"
+            className="fp-btn fp-btn-outline-light bg-[#190B29]/55 px-5 py-3 text-[13px] sm:px-6 sm:py-3.5 sm:text-sm md:px-7 md:text-base"
           >
             Conheça nossa fábrica
           </a>

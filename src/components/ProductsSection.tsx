@@ -85,8 +85,8 @@ export function ProductsSection() {
               />
             </figure>
 
-            <div className="grid grid-cols-12 items-center gap-5 border-t border-[#190B29]/12 pt-6" data-reveal>
-              <figure className="fp-media-zoom col-span-5 overflow-hidden rounded-xl bg-[#391578]">
+            <div className="grid grid-cols-12 items-center gap-4 border-t border-[#190B29]/12 pt-6 sm:gap-5" data-reveal>
+              <figure className="fp-media-zoom col-span-4 overflow-hidden rounded-xl bg-[#391578] sm:col-span-5">
                 <img
                   src={BRAND_CONFIG.media.poteHand}
                   alt="Embalagem oficial Fruit Power Açaí servida na loja"
@@ -96,7 +96,7 @@ export function ProductsSection() {
                   className="aspect-[4/4.5] w-full object-cover object-bottom"
                 />
               </figure>
-              <div className="col-span-7">
+              <div className="col-span-8 sm:col-span-7">
                 <p className="font-display text-lg leading-snug font-bold text-[#190B29] md:text-xl">
                   Identidade própria do primeiro ao último sabor.
                 </p>
